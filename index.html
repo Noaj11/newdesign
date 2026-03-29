@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecobazar - Fresh & Healthy Organic Food</title>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet"> 
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+<script type="importmap">
+{
+  "imports": {
+    "lucide-react": "https://esm.sh/lucide-react@^0.563.0",
+    "react": "https://esm.sh/react@^19.2.4",
+    "react/": "https://esm.sh/react@^19.2.4/"
+  }
+}
+</script>
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container flex-between">
+            <div class="top-bar-left flex-center gap-2">
+                <i data-lucide="map-pin"></i>
+                <span>Store Location: Lincoln- 344, Illinois, Chicago, USA</span>
+            </div>
+            <div class="top-bar-right flex-center gap-4">
+                <div class="dropdown">Eng <span>▼</span></div>
+                <div class="dropdown">USD <span>▼</span></div>
+                <div class="divider"></div>
+                <a href="#" class="auth-link">Sign In / Sign Up</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Header -->
+    <header class="main-header">
+        <div class="container flex-between">
+            <div class="logo flex-center gap-2">
+                <div class="logo-circle">E</div>
+                <span class="logo-text">Ecobazar</span>
+            </div>
+            <div class="search-bar">
+                <div class="search-input-wrapper">
+                    <i data-lucide="search"></i>
+                    <input type="text" placeholder="Search" id="global-search">
+                </div>
+                <button class="btn-primary">Search</button>
+            </div>
+            <div class="header-actions flex-center gap-6">
+                <div class="contact-info flex-center gap-3">
+                    <i data-lucide="phone-call"></i>
+                    <div class="info-text">
+                        <p class="label">24/7 Support</p>
+                        <p class="value">(219) 555-0114</p>
+                    </div>
+                </div>
+                <i data-lucide="heart" class="icon-btn"></i>
+                <div class="cart-wrapper icon-btn">
+                    <i data-lucide="shopping-bag"></i>
+                    <span class="badge" id="cart-count">2</span>
+                </div>
+                <i data-lucide="user" class="icon-btn"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="main-nav">
+        <div class="container">
+            <ul class="nav-links flex-center gap-8">
+                <li class="active">Home <span>▼</span></li>
+                <li>Shop <span>▼</span></li>
+                <li>Pages <span>▼</span></li>
+                <li>Blog <span>▼</span></li>
+                <li>About Us</li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container grid-2 items-center">
+            <div class="hero-content">
+                <span class="subtitle">Welcome to Shopery</span>
+                <h1 class="hero-title">Fresh & Healthy <br><span class="highlight">Organic Food</span></h1>
+                <p class="hero-sale">Sale up to <span class="accent">30% OFF</span></p>
+                <p class="hero-desc">Free shipping on all your order. we deliver, you enjoy</p>
+                <button class="btn-hero">Shop Now <i data-lucide="arrow-right"></i></button>
+            </div>
+            <div data-aos="fade-up"  data-aos-duration="300" class="hero-image">
+                <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&q=80&w=1000" alt="Fresh organic food">
+            </div>
+        </div>
+        <div class="container">
+            <div class="features-bar grid-4 gap-8">
+                <div class="feature-item">
+                    <div class="icon-circle"><i data-lucide="truck"></i></div>
+                    <div class="feature-text">
+                        <h3>Free Shipping</h3>
+                        <p>Free shipping with discount</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="icon-circle"><i data-lucide="headphones"></i></div>
+                    <div class="feature-text">
+                        <h3>Great Support 24/7</h3>
+                        <p>Instant access to Contact</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="icon-circle"><i data-lucide="shield-check"></i></div>
+                    <div class="feature-text">
+                        <h3>100% Secure Payment</h3>
+                        <p>We ensure your money is safe</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="icon-circle"><i data-lucide="wallet"></i></div>
+                    <div class="feature-text">
+                        <h3>Money-Back Guarantee</h3>
+                        <p>30 days money-back</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="categories section-padding">
+        <div class="container">
+            <div class="section-header flex-between">
+                <h2 class="section-title">Shop by Top Categories</h2>
+                <a href="#" class="view-all">View All <i data-lucide="arrow-right"></i></a>
+            </div>
+            <div class="category-grid grid-6 gap-6">
+                <div data-aos="flip-right"  
+     data-aos-offset="300"
+     data-aos-duration="300" class="category-card">
+                    <span class="cat-icon">🥦</span>
+                    <h3>Vegetables</h3>
+                    <p>165 Products</p>
+                </div>
+                <div data-aos="flip-right" data-aos-offset="300"
+     data-aos-duration="300" class="category-card">
+                    <span class="cat-icon">🍎</span>
+                    <h3>Fresh Fruit</h3>
+                    <p>137 Products</p>
+                </div>
+                <div data-aos="flip-right"data-aos-offset="300"
+     data-aos-duration="300" class="category-card">
+                    <span class="cat-icon">🐟</span>
+                    <h3>Fish</h3>
+                    <p>34 Products</p>
+                </div>
+                <div data-aos="flip-right" data-aos-offset="300"
+     data-aos-duration="300" class="category-card">
+                    <span class="cat-icon">🥩</span>
+                    <h3>Meat</h3>
+                    <p>165 Products</p>
+                </div>
+                <div data-aos="flip-right" data-aos-offset="300"
+     data-aos-duration="300" class="category-card">
+                    <span class="cat-icon">🥤</span>
+                    <h3>Water & Drinks</h3>
+                    <p>48 Products</p>
+                </div>
+                <div data-aos="flip-right" data-aos-offset="300"
+     data-aos-duration="300" class="category-card">
+                    <span class="cat-icon">🍿</span>
+                    <h3>Snacks</h3>
+                    <p>165 Products</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Promos -->
+    <section class="promos section-padding">
+        <div class="container grid-2 gap-8">
+            <div data-aos="zoom-out" class="promo-banner" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://i.ibb.co.com/n8761Vbj/Image-29.png')">
+                <div class="promo-content">
+                    <span class="promo-tag">100% ORGANIC</span>
+                    <h3>Fruit & Vegetable</h3>
+                    <p>Starting at <span class="price-tag">$11.99</span></p>
+                    <button class="btn-primary">Shop Now <i data-lucide="arrow-right"></i></button>
+                </div>
+            </div>
+            <div data-aos="zoom-out" class="promo-banner centered" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://i.ibb.co.com/6JtZVGtx/Image-28.png')">
+                <div class="promo-content">
+                    <span class="promo-tag">SALE OFF THE WEEK</span>
+                    <h3>Sales of the Year</h3>
+                    <div class="countdown flex-center gap-4" id="countdown-timer">
+                        <div class="time-box">
+                            <span class="days">00</span>
+                            <span class="label">DAYS</span>
+                        </div>
+                        <div class="time-box">
+                            <span class="hours">02</span>
+                            <span class="label">HOURS</span>
+                        </div>
+                        <div class="time-box">
+                            <span class="mins">18</span>
+                            <span class="label">MINS</span>
+                        </div>
+                        <div class="time-box">
+                            <span class="secs">46</span>
+                            <span class="label">SECS</span>
+                        </div>
+                    </div>
+                    <button class="btn-white">Shop Now <i data-lucide="arrow-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="newsletter flex-between gap-8">
+                <div class="news-text">
+                    <h3>Subscribe Our Newsletter</h3>
+                    <p>Pellentesque eu nibh eget mauris congue mattis matti.</p>
+                </div>
+                <div class="news-form flex-1 flex">
+                    <input type="email" placeholder="Your email address">
+                    <button class="btn-primary">Subscribe</button>
+                </div>
+                <div class="social-links flex gap-3">
+                    <div class="social-icon"><i data-lucide="facebook"></i></div>
+                    <div class="social-icon"><i data-lucide="twitter"></i></div>
+                    <div class="social-icon"><i data-lucide="instagram"></i></div>
+                    <div class="social-icon"><i data-lucide="linkedin"></i></div>
+                </div>
+            </div>
+
+            <div class="footer-grid grid-5 gap-12">
+                <div class="footer-about">
+                    <div class="logo flex-center gap-2 mb-6">
+                        <div class="logo-circle">E</div>
+                        <span class="logo-text">Ecobazar</span>
+                    </div>
+                    <p class="mb-6">Morbi cursus porttitor enim lobortis molestie. Duis gravida turpis dui, eget bibendum magna.</p>
+                    <div class="footer-contact">
+                        <span class="underline">(219) 555-0114</span>
+                        <span class="muted">or</span>
+                        <span class="underline">Proxy@gmail.com</span>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>My Account</h4>
+                    <ul>
+                        <li>My Account</li>
+                        <li>Order History</li>
+                        <li>Shopping Cart</li>
+                        <li>Wishlist</li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Helps</h4>
+                    <ul>
+                        <li>Contact</li>
+                        <li>FAQs</li>
+                        <li>Terms & Condition</li>
+                        <li>Privacy Policy</li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Proxy</h4>
+                    <ul>
+                        <li>About</li>
+                        <li>Shop</li>
+                        <li>Product</li>
+                        <li>Track Order</li>
+                    </ul>
+                </div>
+                <div class="footer-apps">
+                    <h4>Download Mobile App</h4>
+                    <div class="apps flex flex-col gap-3">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Google Play">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Download_on_the_App_Store_Badge.svg" alt="App Store">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container flex-between">
+                <p>Ecobazar eCommerce © 2024. All Rights Reserved</p>
+                <div class="payments flex gap-4">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/Visa_Inc._logo.svg" alt="Visa">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/2/2a/Mastercard-logo.svg" alt="Mastercard">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/b/b5/PayPal.svg" alt="Paypal">
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+    <script>
+  AOS.init();
+</script>
+
+</body>
+</html>
+
